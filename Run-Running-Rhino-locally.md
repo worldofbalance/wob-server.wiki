@@ -1,4 +1,4 @@
-steps to run Running Rhino server locally without:
+steps to run Running Rhino server locally:
 
 1.) Run server from netbeans (dev-rr-before-merge branch)
 
